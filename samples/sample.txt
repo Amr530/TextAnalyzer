@@ -1,0 +1,3 @@
+F# is a functional programming language. Text analysis is useful!
+
+This paragraph has several words, and some words repeat. F# is useful.
