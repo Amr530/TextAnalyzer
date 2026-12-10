@@ -1,0 +1,25 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net10.0</TargetFramework>
+    <RootNamespace>TextAnalyzer</RootNamespace>
+    <AssemblyName>TextAnalyzer</AssemblyName>
+    <GenerateDocumentationFile>true</GenerateDocumentationFile>
+    <TreatWarningsAsErrors>false</TreatWarningsAsErrors>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="Avalonia" Version="12.0.0" />
+    <PackageReference Include="Avalonia.Desktop" Version="12.0.0" />
+    <PackageReference Include="Avalonia.Themes.Fluent" Version="12.0.0" />
+    <PackageReference Include="Tmds.DBus.Protocol" Version="0.92.0" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Input.fs" />
+    <Compile Include="TextCounts.fs" />
+    <Compile Include="WordFrequency.fs" />
+    <Compile Include="Readability.fs" />
+    <Compile Include="Analyzer.fs" />
+    <Compile Include="DesktopWindow.fs" />
+    <Compile Include="Program.fs" />
+  </ItemGroup>
+</Project>
